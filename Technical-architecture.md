@@ -1,13 +1,13 @@
 ## /Train
 
 ### openCV.ipynb
-TODO
+This notebook explores various OpenCV techniques, focused on pre-processing, background subtraction, and blob tracking. Low pass filter and image grayscale are the pre-processing techniques tried. Background subtraction serves as a mask for movement within two image frames. Blob tracking, which identifies contiguous blob segments of a certain shape, size, etc. works best in this case on the raw image itself, rather than pre-processed or background subtracted images. This is likely because the image resolution is low and the vantage point is far from the tram itself, thus making it more difficult to identify a clear blob. On the cases blobs are detected, the function returns the size and location of the blob. The largest blob is chosen to be the tram and depending on the x position of the tram between the two frames, the location is set as "arriving" or "leaving" relative to Roosevelt Island.
 
 ### rgbTest.ipynb
-TODO
+This notebook runs a simple test extracting basic intensity features of the tram images, namely average and standard deviation of RGB. Because there is not a significant difference in these features between images with and without the tram, these features were not used.
 
 ### absdiffTest.ipynb
-TODO
+This notebook explores using the method of background subtraction values to identify tram presence and movement. Departure and arrival images are captured. From the absolute difference between intensity values between frames, we see a major spike when the tram is moving. When the tram is not there, the difference is around 470,000. However, when it is fully in frame, the difference spikes to around 1,000,000. Finally, based on the position of the first detected tram image, if its more on the left side of the image it is classified as arriving. If it is more on the right side, it is classified as departing.
 
 ## /Server
 
