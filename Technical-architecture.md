@@ -24,7 +24,9 @@ TODO
 TODO
 
 ### tramState.py
-TODO
+The TramState class definition contains internal state and logic to report the current status of a docked or incoming tram to Roosevelt Island. The class keeps track of the last departure, last arrival, current running interval and a boolean representing if the tram is currently docked. It maintains three public methods set arrival, set departure and get wait. The set methods are called when our detection logic determines that a tram is arriving at or leaving the island. The get wait method leverages the current state and interval to return one of the following three results:
+* Unknown - The state of the tram is unknown: either the current time is not within the hours of operation, or the system has just booted and has not detected an arrival or departure yet.
+* 
 
 ### tramServer.py
 TODO
