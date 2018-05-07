@@ -30,7 +30,7 @@ TODO
 TODO
 
 ### imageQueue.py
-TODO
+The ImageQueue class definition wraps a standard FIFO queue to pipeline captured image snapshots. The images given to the queue are already represented as numpy matrices for processing. Currently our final product only queues a single image at a time, but we had tested various queue depths to see what level of separation in our image comparison would give the most accurate and quickest detections.
 
 ### lightServer.py
 TODO
