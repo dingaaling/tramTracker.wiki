@@ -7,4 +7,4 @@ This project focuses on real-time object tracking of the Roosevelt Island Tram, 
 * [[Paper prototype|https://github.com/dingaaling/tramTracker/wiki/Paper-prototype]]
 * [[State diagrams|https://github.com/dingaaling/tramTracker/wiki/State-diagrams]]
 * [[Technical architecture|https://github.com/dingaaling/tramTracker/wiki/Technical-architecture]]
-* [[Design point of view|https://github.com/dingaaling/tramTracker/wiki/Design-point-of-view]]
+* [[Video Demo|https://github.com/dingaaling/tramTracker/wiki/Video-demo]]
