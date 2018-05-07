@@ -25,3 +25,12 @@
 
 ### 1525123580-ARRIVING.png
 ![](https://github.com/dingaaling/tramTracker/blob/master/assets/detected/1525123580-ARRIVING.png)
+
+## Edge-case Detections:
+We found cases where workers were doing work on the bridge, this caused a few false positives but did not block our view of detecting the actual tram.
+
+### 1525182564-ARRIVING.png
+![](https://github.com/dingaaling/tramTracker/blob/master/assets/objects/1525182564-ARRIVING.png)
+
+### 1525182800-DEPARTING.png
+![](https://github.com/dingaaling/tramTracker/blob/master/assets/objects/1525182800-DEPARTING.png)
