@@ -1,1 +1,12 @@
 TODO: explain what the code does and what is what
+
+### [Blinking LED - Video](https://drive.google.com/open?id=1cqEJseeskjDCu2MvVls8Ue8C3bLkhseR)
+
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525122042-DEPARTING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525122212-ARRIVING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525122473-DEPARTING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525122648-ARRIVING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525122963-DEPARTING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525123153-ARRIVING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525123339-DEPARTING.png)
+![](https://github.com/dingaaling/tramTracker/tree/master/assets/detected/1525123580-ARRIVING.png)
