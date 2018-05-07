@@ -18,7 +18,7 @@ The BerryNetProvider class definition wraps the following open source library: h
 The BerryNetServer main method instantiates an instance of our BerryNetProvider and leverages a loop to analyze snapshots from the USB camera every three seconds. As we create snapshots the images are stored in the pi in the current directory and parsed detections are output to the console. The product worked really well and we showcase it in our 4/18 technical checkin.
 
 ### tramBlobTracker.py
-TODO
+The TramBlobTracker class definition leveraged OpenCV2 to use a trained blob detection scheme to find the key points in an image that contain an object around the tram's size. This method did not prove to be very accurate, but more information about this can be found in openCV.ipynb where all of the prototyping was documented in Jupiter notebook.
 
 ### tramDiffTracker.py
 TODO
