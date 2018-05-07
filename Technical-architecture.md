@@ -32,7 +32,7 @@ The TramState class definition contains internal state and logic to report the c
 Internally the TramState class has many methods for representing the status of the RIOC schedule. Specifically, the hours of operation, weekend vs weekday night schedules and the difference between rush hour and normal operation based on the current time.
 
 ### tramServer.py
-TODO
+The TramServer main and run methods leverage OpenCV to capture snapshots from the USB camera, ImageQueue, TramState and TramDiffTracker to detect the tram on one second intervals. This is where most of the technology we build comes together and functionality to notify the frontend dashboard and light server over http happens. The business logic within TramState is leveraged once here so we can efficiently report the results to both frontend user experiences with minimal logic in the frontends to avoid duplication. The TramServer is also responsible to creating a new timestamped image whenever a detection occurs, this image is shown on our front end dashboard and is a great way to gain user trust in our estimations. When talking to users it was clear that seeing the actual tram and data was the best way to prove that it was working and reliable.
 
 ### imageQueue.py
 The ImageQueue class definition wraps a standard FIFO queue to pipeline captured image snapshots. The images given to the queue are already represented as Numpy matrices for processing. Currently our final product only queues a single image at a time, but we had tested various queue depths to see what level of separation in our image comparison would give the most accurate and quickest detections.
