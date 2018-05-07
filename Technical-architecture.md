@@ -29,6 +29,8 @@ The TramState class definition contains internal state and logic to report the c
 * Docked - There is at least one tram docked on the island: this state also returns a count of how many seconds the first tram to dock has been waiting (ie no departure has happened since at least one tram docked).
 * Estimate - The last event detected was a departure and we will estimate the time till next departure based on the RIOC hours of operation and rush hour schedule. The value returned along with this state is the number of seconds till the next arrival. The value may be negative if we find the tram to be delayed.
 
+Internally the TramState class has many methods for representing the status of the RIOC schedule. Specifically, the hours of operation, weekend vs weekday night schedules and the difference between rush hour and normal operation based on the current time.
+
 ### tramServer.py
 TODO
 
