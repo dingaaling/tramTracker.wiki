@@ -43,3 +43,4 @@ The LightServer main method leverages Flask to enable an endpoint for controllin
 ## /Dashboard
 
 ### style.css, index.html, index.js, server.js
+The frontend components of the dashboard leverages Node Js to build a simple experience for users to see the current state of the tram in relation to Roosevelt Island. The architecture is very similar to what we built in the distant pictures lab exercise. Websockets are heavily utilized to communicate updates back to connected client browsers, and an http post route is enabled to allow the TramServer to send updates to the frontend service.
