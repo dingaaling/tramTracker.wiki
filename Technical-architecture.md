@@ -1,7 +1,7 @@
-## Train
+## /Train
 TODO
 
-## Server
+## /Server
 
 ### berryNetProvider.py
 TODO
@@ -27,6 +27,6 @@ TODO
 ### lightServer.py
 TODO
 
-## Dashboard
+## /Dashboard
 
 ### style.css, index.html, index.js, server.js
