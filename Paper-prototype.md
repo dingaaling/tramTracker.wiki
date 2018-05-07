@@ -1,1 +1,5 @@
-TODO: link images of paper prototype
+### Paper Prototype #1 of LED Display (for user interviews)
+![](https://github.com/dingaaling/tramTracker/blob/master/design/leddisplay_1.JPG)
+
+### Paper Prototype #2 of LED Display (for user interviews)
+![](https://github.com/dingaaling/tramTracker/blob/master/design/leddisplay_2.JPG)
