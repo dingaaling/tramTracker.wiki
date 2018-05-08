@@ -1,1 +1,2 @@
-TODO: create and link state diagrams
+### State Diagram
+![](https://github.com/dingaaling/tramTracker/blob/master/design/IMG_1580.JPG)
