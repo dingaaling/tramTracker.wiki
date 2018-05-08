@@ -19,7 +19,7 @@ This project focuses on real-time object tracking of the Roosevelt Island Tram, 
 ![](https://github.com/dingaaling/tramTracker/blob/master/assets/dashboard.jpg)
 
 ### Display
-TODO
+![](https://github.com/dingaaling/tramTracker/blob/master/display/IMG_1581.JPG)
 
 ### Camera
 ![](https://github.com/dingaaling/tramTracker/blob/master/assets/camera.jpg)
